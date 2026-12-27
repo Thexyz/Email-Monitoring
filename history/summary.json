@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 301,
+      "2026-12-27": 291,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -379,8 +380,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -389,18 +389,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/outlook.live.com.ico",
     "slug": "outlook",
     "status": "down",
-    "uptime": "55.34%",
+    "uptime": "55.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 148,
-    "timeDay": 80,
+    "timeDay": 0,
     "timeWeek": 80,
     "timeMonth": 126,
     "timeYear": 138,
     "dailyMinutesDown": {
-      "2026-12-26": 301,
+      "2026-12-27": 291,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -763,8 +764,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -779,10 +779,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 170,
-    "timeDay": 186,
-    "timeWeek": 148,
+    "timeDay": 0,
+    "timeWeek": 186,
     "timeMonth": 122,
-    "timeYear": 173,
+    "timeYear": 174,
     "dailyMinutesDown": {}
   },
   {
@@ -797,10 +797,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 160,
-    "timeDay": 294,
-    "timeWeek": 229,
+    "timeDay": 0,
+    "timeWeek": 294,
     "timeMonth": 161,
-    "timeYear": 163,
+    "timeYear": 164,
     "dailyMinutesDown": {}
   },
   {
@@ -815,8 +815,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
     "time": 404,
-    "timeDay": 128,
-    "timeWeek": 120,
+    "timeDay": 0,
+    "timeWeek": 128,
     "timeMonth": 129,
     "timeYear": 399,
     "dailyMinutesDown": {
@@ -838,8 +838,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 320,
-    "timeDay": 262,
-    "timeWeek": 367,
+    "timeDay": 0,
+    "timeWeek": 262,
     "timeMonth": 308,
     "timeYear": 329,
     "dailyMinutesDown": {}
@@ -856,8 +856,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.40%",
     "time": 880,
-    "timeDay": 838,
-    "timeWeek": 941,
+    "timeDay": 0,
+    "timeWeek": 838,
     "timeMonth": 818,
     "timeYear": 834,
     "dailyMinutesDown": {
